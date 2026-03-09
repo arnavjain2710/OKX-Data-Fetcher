@@ -1,0 +1,244 @@
+/home/shahid/anaconda3/lib/python3.11/site-packages/pandas/core/arrays/masked.py:60: UserWarning: Pandas requires version '1.3.6' or newer of 'bottleneck' (version '1.3.5' currently installed).
+  from pandas.core import (
+Initialized Backtester in VERBOSE mode.
+Initial Capital: 1,000.00, Transaction Cost: 0.5 bps
+
+--- Starting Backtest: Live Trade Log ---
+
+>>> Processing Batch 1/11: data_hour_0.csv.gz
+2025-10-01 10:01:03.006000 | OPEN SHORT  | Price: 4,310.1545 | Qty: 0.2320 | Imb: -0.1927
+  -> No closed trades to summarize for 'Batch 1 Summary'.
+
+>>> Processing Batch 2/11: data_hour_1.csv.gz
+2025-10-01 11:04:21.007000 | CLOSE SHORT | Price: 4,292.1546 | Imb: 0.1104 | Theoretical:   4.2783 | Slippage:   4.2759 | Realized:   4.1762 | Duration: 3798.00s
+2025-10-01 11:04:21.007000 | OPEN LONG   | Price: 4,292.1546 | Qty: 0.2330  | Imb: 0.1104
+2025-10-01 11:28:11.001000 | CLOSE LONG  | Price: 4,299.6050 | Imb: -0.0742 | Theoretical:   1.8382 | Slippage:   1.8359 | Realized:   1.7358 | Duration: 1429.99s
+2025-10-01 11:28:11.001000 | OPEN SHORT  | Price: 4,299.6050 | Qty: 0.2326 | Imb: -0.0742
+
+--- Batch 2 Summary ---
+
+  Metrics for pnl_theoretical:
+    Total PnL:       6.1165
+    Win Rate:  100.00%      (2 wins, 0 losses)
+    Sharpe Ratio (per-trade): 1.7725 
+
+  Metrics for pnl_after_slippage:
+    Total PnL:       6.1119
+    Win Rate:  100.00%      (2 wins, 0 losses)
+    Sharpe Ratio (per-trade): 1.7712 
+
+  Metrics for pnl_realized:
+    Total PnL:       5.9120
+    Win Rate:  100.00%      (2 wins, 0 losses)
+    Sharpe Ratio (per-trade): 1.7130 
+
+>>> Processing Batch 3/11: data_hour_2.csv.gz
+2025-10-01 12:02:20.004000 | CLOSE SHORT | Price: 4,302.4851 | Imb: 0.1303 | Theoretical:  -0.5675 | Slippage:  -0.5698 | Realized:  -0.6699 | Duration: 2049.00s
+2025-10-01 12:02:20.004000 | OPEN LONG   | Price: 4,302.4851 | Qty: 0.2324  | Imb: 0.1303
+2025-10-01 12:16:00.003000 | CLOSE LONG  | Price: 4,293.7853 | Imb: -0.0283 | Theoretical:  -1.9198 | Slippage:  -1.9221 | Realized:  -2.0220 | Duration: 820.00s
+2025-10-01 12:16:00.003000 | OPEN SHORT  | Price: 4,293.7853 | Qty: 0.2329 | Imb: -0.0283
+2025-10-01 12:16:28.003000 | CLOSE SHORT | Price: 4,297.0348 | Imb: -0.0132 | Theoretical:  -0.5997 | Slippage:  -0.6568 | Realized:  -0.7568 | Duration: 28.00s
+2025-10-01 12:16:28.003000 | OPEN LONG   | Price: 4,297.0348 | Qty: 0.2327  | Imb: -0.0132
+2025-10-01 12:22:51.004000 | CLOSE LONG  | Price: 4,301.4749 | Imb: -0.1265 | Theoretical:   1.1904 | Slippage:   1.1333 | Realized:   1.0333 | Duration: 383.00s
+2025-10-01 12:22:51.004000 | OPEN SHORT  | Price: 4,301.4749 | Qty: 0.2325 | Imb: -0.1265
+2025-10-01 12:27:57.004000 | CLOSE SHORT | Price: 4,305.9353 | Imb: 0.0626 | Theoretical:  -0.9346 | Slippage:  -0.9369 | Realized:  -1.0369 | Duration: 306.00s
+2025-10-01 12:27:57.004000 | OPEN LONG   | Price: 4,305.9353 | Qty: 0.2322  | Imb: 0.0626
+2025-10-01 12:32:13.004000 | CLOSE LONG  | Price: 4,300.0850 | Imb: -0.1465 | Theoretical:  -1.2564 | Slippage:  -1.2587 | Realized:  -1.3587 | Duration: 256.00s
+2025-10-01 12:32:13.004000 | OPEN SHORT  | Price: 4,300.0850 | Qty: 0.2326 | Imb: -0.1465
+2025-10-01 12:39:46.004000 | CLOSE SHORT | Price: 4,303.8452 | Imb: 0.0522 | Theoretical:  -0.7721 | Slippage:  -0.7744 | Realized:  -0.8744 | Duration: 453.00s
+2025-10-01 12:39:46.004000 | OPEN LONG   | Price: 4,303.8452 | Qty: 0.2324  | Imb: 0.0522
+2025-10-01 12:42:09.004000 | CLOSE LONG  | Price: 4,296.5852 | Imb: -0.1116 | Theoretical:  -1.5846 | Slippage:  -1.5870 | Realized:  -1.6869 | Duration: 143.00s
+2025-10-01 12:42:09.004000 | OPEN SHORT  | Price: 4,296.5852 | Qty: 0.2327 | Imb: -0.1116
+
+--- Batch 3 Summary ---
+
+  Metrics for pnl_theoretical:
+    Total PnL:      -6.4443
+    Win Rate:  12.50%       (1 wins, 7 losses)
+    Sharpe Ratio (per-trade): -0.8592
+
+  Metrics for pnl_after_slippage:
+    Total PnL:      -6.5724
+    Win Rate:  12.50%       (1 wins, 7 losses)
+    Sharpe Ratio (per-trade): -0.8937
+
+  Metrics for pnl_realized:
+    Total PnL:      -7.3723
+    Win Rate:  12.50%       (1 wins, 7 losses)
+    Sharpe Ratio (per-trade): -1.0025
+
+>>> Processing Batch 4/11: data_hour_3.csv.gz
+2025-10-01 13:13:11.001000 | CLOSE SHORT | Price: 4,292.7246 | Imb: 0.1720 | Theoretical:   1.0008 | Slippage:   0.9985 | Realized:   0.8985 | Duration: 1862.00s
+2025-10-01 13:13:11.001000 | OPEN LONG   | Price: 4,292.7246 | Qty: 0.2330  | Imb: 0.1720
+2025-10-01 13:30:53.001000 | CLOSE LONG  | Price: 4,289.0055 | Imb: -0.0778 | Theoretical:  -0.7641 | Slippage:  -0.7664 | Realized:  -0.8664 | Duration: 1062.00s
+2025-10-01 13:30:53.001000 | OPEN SHORT  | Price: 4,289.0055 | Qty: 0.2332 | Imb: -0.0778
+2025-10-01 13:31:35.001000 | CLOSE SHORT | Price: 4,297.9749 | Imb: 0.0482 | Theoretical:  -1.9888 | Slippage:  -1.9911 | Realized:  -2.0912 | Duration: 42.00s
+2025-10-01 13:31:35.001000 | OPEN LONG   | Price: 4,297.9749 | Qty: 0.2327  | Imb: 0.0482
+2025-10-01 13:34:47.001000 | CLOSE LONG  | Price: 4,289.8755 | Imb: -0.1132 | Theoretical:  -1.7822 | Slippage:  -1.7846 | Realized:  -1.8845 | Duration: 192.00s
+2025-10-01 13:34:47.001000 | OPEN SHORT  | Price: 4,289.8755 | Qty: 0.2331 | Imb: -0.1132
+2025-10-01 13:35:59.001000 | CLOSE SHORT | Price: 4,298.1049 | Imb: 0.1288 | Theoretical:  -1.8159 | Slippage:  -1.8182 | Realized:  -1.9183 | Duration: 72.00s
+2025-10-01 13:35:59.001000 | OPEN LONG   | Price: 4,298.1049 | Qty: 0.2327  | Imb: 0.1288
+2025-10-01 13:37:49.001000 | CLOSE LONG  | Price: 4,291.9454 | Imb: -0.0767 | Theoretical:  -1.3308 | Slippage:  -1.3331 | Realized:  -1.4331 | Duration: 110.00s
+2025-10-01 13:37:49.001000 | OPEN SHORT  | Price: 4,291.9454 | Qty: 0.2330 | Imb: -0.0767
+2025-10-01 13:38:38.001000 | CLOSE SHORT | Price: 4,298.9249 | Imb: 0.0942 | Theoretical:  -1.5238 | Slippage:  -1.5261 | Realized:  -1.6262 | Duration: 49.00s
+2025-10-01 13:38:38.001000 | OPEN LONG   | Price: 4,298.9249 | Qty: 0.2326  | Imb: 0.0942
+2025-10-01 13:42:35.001000 | CLOSE LONG  | Price: 4,289.3655 | Imb: -0.1601 | Theoretical:  -2.1215 | Slippage:  -2.1238 | Realized:  -2.2237 | Duration: 237.00s
+2025-10-01 13:42:35.001000 | OPEN SHORT  | Price: 4,289.3655 | Qty: 0.2331 | Imb: -0.1601
+2025-10-01 13:46:29.001000 | CLOSE SHORT | Price: 4,298.8849 | Imb: 0.1351 | Theoretical:  -2.1169 | Slippage:  -2.1192 | Realized:  -2.2193 | Duration: 234.00s
+2025-10-01 13:46:29.001000 | OPEN LONG   | Price: 4,298.8849 | Qty: 0.2326  | Imb: 0.1351
+2025-10-01 13:48:53.001000 | CLOSE LONG  | Price: 4,288.2456 | Imb: -0.1606 | Theoretical:  -2.3727 | Slippage:  -2.3750 | Realized:  -2.4749 | Duration: 144.00s
+2025-10-01 13:48:53.001000 | OPEN SHORT  | Price: 4,288.2456 | Qty: 0.2332 | Imb: -0.1606
+2025-10-01 13:55:10.001000 | CLOSE SHORT | Price: 4,298.9449 | Imb: 0.1228 | Theoretical:  -2.3926 | Slippage:  -2.3949 | Realized:  -2.4950 | Duration: 377.00s
+2025-10-01 13:55:10.001000 | OPEN LONG   | Price: 4,298.9449 | Qty: 0.2326  | Imb: 0.1228
+
+--- Batch 4 Summary ---
+
+  Metrics for pnl_theoretical:
+    Total PnL:     -17.2085
+    Win Rate:  9.09%        (1 wins, 10 losses)
+    Sharpe Ratio (per-trade): -1.6031
+
+  Metrics for pnl_after_slippage:
+    Total PnL:     -17.2341
+    Win Rate:  9.09%        (1 wins, 10 losses)
+    Sharpe Ratio (per-trade): -1.6055
+
+  Metrics for pnl_realized:
+    Total PnL:     -18.3341
+    Win Rate:  9.09%        (1 wins, 10 losses)
+    Sharpe Ratio (per-trade): -1.7080
+
+>>> Processing Batch 5/11: data_hour_4.csv.gz
+2025-10-01 14:01:22.001000 | CLOSE LONG  | Price: 4,292.2854 | Imb: -0.1104 | Theoretical:  -1.4469 | Slippage:  -1.4492 | Realized:  -1.5491 | Duration: 372.00s
+2025-10-01 14:01:22.001000 | OPEN SHORT  | Price: 4,292.2854 | Qty: 0.2330 | Imb: -0.1104
+2025-10-01 14:01:52.001000 | CLOSE SHORT | Price: 4,298.5649 | Imb: 0.0961 | Theoretical:  -1.3606 | Slippage:  -1.3629 | Realized:  -1.4630 | Duration: 30.00s
+2025-10-01 14:01:52.001000 | OPEN LONG   | Price: 4,298.5649 | Qty: 0.2326  | Imb: 0.0961
+2025-10-01 14:05:24.001000 | CLOSE LONG  | Price: 4,312.7344 | Imb: -0.0956 | Theoretical:   3.3988 | Slippage:   3.3965 | Realized:   3.2963 | Duration: 212.00s
+2025-10-01 14:05:24.001000 | OPEN SHORT  | Price: 4,312.7344 | Qty: 0.2319 | Imb: -0.0956
+2025-10-01 14:05:39.001000 | CLOSE SHORT | Price: 4,315.3558 | Imb: 0.1075 | Theoretical:  -0.5055 | Slippage:  -0.5078 | Realized:  -0.6078 | Duration: 15.00s
+2025-10-01 14:05:39.001000 | OPEN LONG   | Price: 4,315.3558 | Qty: 0.2317  | Imb: 0.1075
+2025-10-01 14:05:52.001000 | CLOSE LONG  | Price: 4,312.7344 | Imb: -0.0593 | Theoretical:  -0.5052 | Slippage:  -0.5075 | Realized:  -0.6075 | Duration: 13.00s
+2025-10-01 14:05:52.001000 | OPEN SHORT  | Price: 4,312.7344 | Qty: 0.2319 | Imb: -0.0593
+2025-10-01 14:07:00.001000 | CLOSE SHORT | Price: 4,316.7558 | Imb: -0.1617 | Theoretical:  -0.4858 | Slippage:  -0.8324 | Realized:  -0.9325 | Duration: 68.00s
+2025-10-01 14:07:00.001000 | OPEN LONG   | Price: 4,316.7558 | Qty: 0.2317  | Imb: -0.1617
+2025-10-01 14:07:31.001000 | CLOSE LONG  | Price: 4,310.7845 | Imb: -0.1636 | Theoretical:  -0.9370 | Slippage:  -1.2834 | Realized:  -1.3833 | Duration: 31.00s
+2025-10-01 14:07:31.001000 | OPEN SHORT  | Price: 4,310.7845 | Qty: 0.2320 | Imb: -0.1636
+2025-10-01 14:10:06 | CLOSE SHORT | Price: 4,307.7254 | Imb: 0.1166 | Theoretical:   0.8119 | Slippage:   0.8096 | Realized:   0.7096 | Duration: 155.00s
+2025-10-01 14:10:06 | OPEN LONG   | Price: 4,307.7254 | Qty: 0.2321  | Imb: 0.1166
+2025-10-01 14:12:18.001000 | CLOSE LONG  | Price: 4,306.6747 | Imb: -0.1558 | Theoretical:  -0.1416 | Slippage:  -0.1439 | Realized:  -0.2439 | Duration: 132.00s
+2025-10-01 14:12:18.001000 | OPEN SHORT  | Price: 4,306.6747 | Qty: 0.2322 | Imb: -0.1558
+2025-10-01 14:18:24.001000 | CLOSE SHORT | Price: 4,310.0655 | Imb: 0.1693 | Theoretical:  -0.6850 | Slippage:  -0.6873 | Realized:  -0.7873 | Duration: 366.00s
+2025-10-01 14:18:24.001000 | OPEN LONG   | Price: 4,310.0655 | Qty: 0.2320  | Imb: 0.1693
+2025-10-01 14:22:15.001000 | CLOSE LONG  | Price: 4,302.9348 | Imb: -0.1123 | Theoretical:  -1.5522 | Slippage:  -1.5545 | Realized:  -1.6544 | Duration: 231.00s
+2025-10-01 14:22:15.001000 | OPEN SHORT  | Price: 4,302.9348 | Qty: 0.2324 | Imb: -0.1123
+2025-10-01 14:25:30.002000 | CLOSE SHORT | Price: 4,309.7755 | Imb: 0.1571 | Theoretical:  -1.4874 | Slippage:  -1.4897 | Realized:  -1.5898 | Duration: 195.00s
+2025-10-01 14:25:30.002000 | OPEN LONG   | Price: 4,309.7755 | Qty: 0.2320  | Imb: 0.1571
+2025-10-01 14:32:09.002000 | CLOSE LONG  | Price: 4,312.8943 | Imb: -0.0354 | Theoretical:   0.8260 | Slippage:   0.8237 | Realized:   0.7237 | Duration: 399.00s
+2025-10-01 14:32:09.002000 | OPEN SHORT  | Price: 4,312.8943 | Qty: 0.2319 | Imb: -0.0354
+2025-10-01 14:33:02.003000 | CLOSE SHORT | Price: 4,318.6059 | Imb: 0.0094 | Theoretical:  -1.2219 | Slippage:  -1.2242 | Realized:  -1.3243 | Duration: 53.00s
+2025-10-01 14:33:02.003000 | OPEN LONG   | Price: 4,318.6059 | Qty: 0.2316  | Imb: 0.0094
+2025-10-01 14:45:32.003000 | CLOSE LONG  | Price: 4,326.1337 | Imb: -0.0985 | Theoretical:   1.8455 | Slippage:   1.8432 | Realized:   1.7431 | Duration: 750.00s
+2025-10-01 14:45:32.003000 | OPEN SHORT  | Price: 4,326.1337 | Qty: 0.2312 | Imb: -0.0985
+2025-10-01 14:54:51.003000 | CLOSE SHORT | Price: 4,326.7963 | Imb: 0.1371 | Theoretical:  -0.0509 | Slippage:  -0.0532 | Realized:  -0.1532 | Duration: 559.00s
+2025-10-01 14:54:51.003000 | OPEN LONG   | Price: 4,326.7963 | Qty: 0.2311  | Imb: 0.1371
+
+--- Batch 5 Summary ---
+
+  Metrics for pnl_theoretical:
+    Total PnL:      -3.4976
+    Win Rate:  25.00%       (4 wins, 12 losses)
+    Sharpe Ratio (per-trade): -0.1608
+
+  Metrics for pnl_after_slippage:
+    Total PnL:      -4.2230
+    Win Rate:  25.00%       (4 wins, 12 losses)
+    Sharpe Ratio (per-trade): -0.1912
+
+  Metrics for pnl_realized:
+    Total PnL:      -5.8233
+    Win Rate:  25.00%       (4 wins, 12 losses)
+    Sharpe Ratio (per-trade): -0.2636
+
+>>> Processing Batch 6/11: data_hour_5.csv.gz
+2025-10-01 15:08:50.005000 | CLOSE LONG  | Price: 4,321.3139 | Imb: -0.1443 | Theoretical:  -1.1648 | Slippage:  -1.1671 | Realized:  -1.2671 | Duration: 839.00s
+2025-10-01 15:08:50.005000 | OPEN SHORT  | Price: 4,321.3139 | Qty: 0.2314 | Imb: -0.1443
+2025-10-01 15:18:31.005000 | CLOSE SHORT | Price: 4,326.5763 | Imb: 0.1715 | Theoretical:  -1.1154 | Slippage:  -1.1177 | Realized:  -1.2178 | Duration: 581.00s
+2025-10-01 15:18:31.005000 | OPEN LONG   | Price: 4,326.5763 | Qty: 0.2311  | Imb: 0.1715
+2025-10-01 15:30:15.005000 | CLOSE LONG  | Price: 4,331.8934 | Imb: -0.0473 | Theoretical:   1.3313 | Slippage:   1.3290 | Realized:   1.2289 | Duration: 704.00s
+2025-10-01 15:30:15.005000 | OPEN SHORT  | Price: 4,331.8934 | Qty: 0.2308 | Imb: -0.0473
+2025-10-01 15:35:38.005000 | CLOSE SHORT | Price: 4,336.4668 | Imb: 0.1447 | Theoretical:  -0.9534 | Slippage:  -0.9557 | Realized:  -1.0558 | Duration: 323.00s
+2025-10-01 15:35:38.005000 | OPEN LONG   | Price: 4,336.4668 | Qty: 0.2306  | Imb: 0.1447
+2025-10-01 15:46:52.005000 | CLOSE LONG  | Price: 4,331.1734 | Imb: -0.1764 | Theoretical:  -1.1184 | Slippage:  -1.1207 | Realized:  -1.2207 | Duration: 674.00s
+2025-10-01 15:46:52.005000 | OPEN SHORT  | Price: 4,331.1734 | Qty: 0.2309 | Imb: -0.1764
+2025-10-01 16:00:47.005000 | CLOSE SHORT | Price: 4,332.2166 | Imb: 0.0764 | Theoretical:  -0.1385 | Slippage:  -0.1408 | Realized:  -0.2409 | Duration: 835.00s
+2025-10-01 16:00:47.005000 | OPEN LONG   | Price: 4,332.2166 | Qty: 0.2308  | Imb: 0.0764
+
+--- Batch 6 Summary ---
+
+  Metrics for pnl_theoretical:
+    Total PnL:      -3.1593
+    Win Rate:  16.67%       (1 wins, 5 losses)
+    Sharpe Ratio (per-trade): -0.5325
+
+  Metrics for pnl_after_slippage:
+    Total PnL:      -3.1731
+    Win Rate:  16.67%       (1 wins, 5 losses)
+    Sharpe Ratio (per-trade): -0.5348
+
+  Metrics for pnl_realized:
+    Total PnL:      -3.7732
+    Win Rate:  16.67%       (1 wins, 5 losses)
+    Sharpe Ratio (per-trade): -0.6360
+
+>>> Processing Batch 7/11: data_hour_6.csv.gz
+2025-10-01 16:01:38.005000 | CLOSE LONG  | Price: 4,326.6437 | Imb: -0.0751 | Theoretical:  -1.1842 | Slippage:  -1.1865 | Realized:  -1.2864 | Duration: 51.00s
+2025-10-01 16:01:38.005000 | OPEN SHORT  | Price: 4,326.6437 | Qty: 0.2311 | Imb: -0.0751
+2025-10-01 16:05:43.005000 | CLOSE SHORT | Price: 4,328.6764 | Imb: 0.1014 | Theoretical:  -0.3675 | Slippage:  -0.3698 | Realized:  -0.4698 | Duration: 245.00s
+2025-10-01 16:05:43.005000 | OPEN LONG   | Price: 4,328.6764 | Qty: 0.2310  | Imb: 0.1014
+2025-10-01 16:35:33.008000 | CLOSE LONG  | Price: 4,327.9736 | Imb: -0.1098 | Theoretical:  -0.0601 | Slippage:  -0.0624 | Realized:  -0.1624 | Duration: 1790.00s
+2025-10-01 16:35:33.008000 | OPEN SHORT  | Price: 4,327.9736 | Qty: 0.2311 | Imb: -0.1098
+2025-10-01 16:38:06.008000 | CLOSE SHORT | Price: 4,338.7369 | Imb: 0.0773 | Theoretical:  -2.3845 | Slippage:  -2.3868 | Realized:  -2.4869 | Duration: 153.00s
+2025-10-01 16:38:06.008000 | OPEN LONG   | Price: 4,338.7369 | Qty: 0.2305  | Imb: 0.0773
+2025-10-01 16:50:16.006000 | CLOSE LONG  | Price: 4,330.9234 | Imb: -0.0988 | Theoretical:  -1.6987 | Slippage:  -1.7010 | Realized:  -1.8009 | Duration: 730.00s
+2025-10-01 16:50:16.006000 | OPEN SHORT  | Price: 4,330.9234 | Qty: 0.2309 | Imb: -0.0988
+
+--- Batch 7 Summary ---
+
+  Metrics for pnl_theoretical:
+    Total PnL:      -5.6948
+    Win Rate:  0.00%        (0 wins, 5 losses)
+    Sharpe Ratio (per-trade): -1.1963
+
+  Metrics for pnl_after_slippage:
+    Total PnL:      -5.7064
+    Win Rate:  0.00%        (0 wins, 5 losses)
+    Sharpe Ratio (per-trade): -1.1987
+
+  Metrics for pnl_realized:
+    Total PnL:      -6.2064
+    Win Rate:  0.00%        (0 wins, 5 losses)
+    Sharpe Ratio (per-trade): -1.3037
+
+>>> Processing Batch 8/11: data_hour_7.csv.gz
+Traceback (most recent call last):
+  File "/home/shahid/3.Arnav/crypto/strategies/imb_v3.py", line 66, in <module>
+    my_backtester.run(strategy_function=set_position)
+  File "/home/shahid/3.Arnav/crypto/backtesters/backtester_v3.py", line 245, in run
+    self.data = self._load_and_prepare_batch(filepath)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shahid/3.Arnav/crypto/backtesters/backtester_v3.py", line 66, in _load_and_prepare_batch
+    df = combined_raw_df.copy()
+         ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shahid/anaconda3/lib/python3.11/site-packages/pandas/core/generic.py", line 6811, in copy
+    data = self._mgr.copy(deep=deep)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shahid/anaconda3/lib/python3.11/site-packages/pandas/core/internals/managers.py", line 593, in copy
+    res = self.apply("copy", deep=deep)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shahid/anaconda3/lib/python3.11/site-packages/pandas/core/internals/managers.py", line 363, in apply
+    applied = getattr(b, f)(**kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shahid/anaconda3/lib/python3.11/site-packages/pandas/core/internals/blocks.py", line 796, in copy
+    values = values.copy()
+             ^^^^^^^^^^^^^
+KeyboardInterrupt
